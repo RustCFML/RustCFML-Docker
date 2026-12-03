@@ -37,7 +37,7 @@
 # --build-arg RUSTCFML_VERSION=vX.Y.Z.
 #
 # Graceful shutdown on SIGTERM needs >= v0.653.14 (see STOPSIGNAL below).
-ARG RUSTCFML_VERSION=v0.755.1
+ARG RUSTCFML_VERSION=v0.756.0
 
 # ---------------------------------------------------------------------------
 # Stage 1: fetch the release binary for the TARGET platform, running on the
